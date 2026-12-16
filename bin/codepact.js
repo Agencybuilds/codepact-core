@@ -214,7 +214,7 @@ function main() {
 			const message = `Baseline: ${baselineStatus.accepted} accepted, ${baselineStatus.stale.length} stale` +
 				(baselineStatus.written === undefined ? "." : `; ${baselineStatus.written} recorded.`)
 			output += `\n\n${message}`
-			for (const identity of baselineStatus.stale) output += `\nStale: ${JSON.stringify(identity)}`
+			for (const identity of baselineStatus.stale) process.stderr.write(`Stale: ${JSON.stringify(identity)}\n`)
 		}
 	}
 
