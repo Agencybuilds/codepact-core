@@ -5,8 +5,12 @@
   "type": "module",
   "license": "MIT",
   "main": "src/index.js",
+  "types": "src/index.d.ts",
   "exports": {
-    ".": "./src/index.js"
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
   },
   "bin": {
     "codepact": "bin/codepact.js"
